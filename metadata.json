@@ -1,0 +1,6 @@
+{
+  "name": "Smart Inventory AI",
+  "description": "Smart inventory stacking, algorithmic forecasting, automated routing, virtual barcode scanning, and real-time stock monitoring.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
